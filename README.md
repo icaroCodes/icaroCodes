@@ -8,7 +8,7 @@
 Desenvolvedor focado em transformar problemas reais em soluções digitais eficientes e bem estruturadas.
 
 ### 💻 Formação Profissional (192h)
-Formação certificada orientada ao mercado, com foco prático no desenvolvimento de aplicações web modernas utilizando JavaScript, React, Node.js, bancos de dados, Git, Figma e arquitetura de software.
+Formação certificada orientada ao mercado, com foco prático no desenvolvimento de aplicações web modernas utilizando JavaScript, React, Node.js, bancos de dados, Git, Github, Figma e boas práticas.
 
 ---
 
