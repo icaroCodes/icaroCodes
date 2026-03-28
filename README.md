@@ -5,20 +5,10 @@
 </p>
 
 ### 🌐 Fullstack Developer
-Desenvolvedor focado em criar aplicações modernas utilizando JavaScript, frameworks, bibliotecas e bancos de dados. Busco evolução constante, interfaces minimalistas e soluções eficientes, escaláveis e bem estruturadas.
+Desenvolvedor focado em transformar problemas reais em soluções digitais eficientes e bem estruturadas.
 
->[!NOTE]
-> Sempre aprendendo, evoluindo e construindo projetos com foco em qualidade, performance e boas práticas.
-
-### 💻 Formação em Desenvolvimento Fullstack
-Formação profissional com foco prático em:
-JavaScript, React, Node.js, bancos de dados, Git e arquitetura moderna de aplicações web.
-
-### 🤝 Colaboração e Projetos
-Aberto a colaborações em projetos open source, trabalhos freelance. Gosto de transformar ideias em produtos reais através de organização e boa experiência do usuário.
-
-### 🌱 Filosofia como Desenvolvedor
-Acredito na tecnologia como ferramenta para simplificar processos e melhorar a vida das pessoas. Atuo no front-end, back-end e Design, criando soluções completas com foco em performance, estética e usabilidade.
+### 💻 Formação Profissional (192h)
+Formação certificada orientada ao mercado, com foco prático no desenvolvimento de aplicações web modernas utilizando JavaScript, React, Node.js, bancos de dados, Git, Figma e arquitetura de software.
 
 ---
 
