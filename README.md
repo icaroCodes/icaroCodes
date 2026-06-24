@@ -7,14 +7,6 @@
 ### 🌐 Fullstack Developer
 Desenvolvedor focado em transformar problemas reais em soluções digitais eficientes e bem estruturadas.
 
-### 💻 Formação Profissional (192h)
-Formação certificada orientada ao mercado, com foco prático no desenvolvimento de aplicações web modernas utilizando JavaScript, React, Node.js, bancos de dados, Git, Github, Figma e boas práticas.
-
----
-
-[![Instagram](https://img.shields.io/badge/Instagram-white?style=for-the-badge&logo=instagram&logoColor=black)](https://www.instagram.com/icarodevzinho/)
-[![Youtube](https://img.shields.io/badge/Youtube-white?style=for-the-badge&logo=youtube&logoColor=black)](https://www.youtube.com/@icaroCodes)
-
 ---
 
 ### 🛠 Tecnologias no meu dia a dia
